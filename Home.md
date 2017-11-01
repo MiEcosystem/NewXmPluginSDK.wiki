@@ -29,7 +29,7 @@
 
 ## 蓝牙设备的固件升级（OTA），插件如何处理？
 >请参考[蓝牙固件升级API](https://github.com/MiEcosystem/NewXmPluginSDK/blob/master/API%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3/%E8%93%9D%E7%89%99%E5%9B%BA%E4%BB%B6%E5%8D%87%E7%BA%A7API.md)
-
+>
 >米家app不支持插件后台Service运行固件升级，只能在Activity中执行固件升级。
 
 ## 插件是否允许访问自己的后台服务器？
