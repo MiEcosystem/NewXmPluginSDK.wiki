@@ -1,6 +1,6 @@
 # 常见问题
 
-## 米家app提供的API都有个api level，这个是什么意思？
+## 米家app提供的每个API都有个对应的api level，这个是什么意思？
 >每一个版本的米家app都有一个对应的插件api level，只有低于这个api level的插件才能在此版本的米家app运行。
 >当米家app给插件提供新的API时，我们会修改整个app的api level，确保插件不会在低版本的米家app调用这些API。
 
