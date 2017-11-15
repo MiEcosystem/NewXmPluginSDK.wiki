@@ -36,4 +36,4 @@
 >插件禁止直接访问自己的网络服务，需要进行后台对接，否则无法通过审核，详情请咨询小米智能家庭后台工作人员。
 
 ## 为什么插件在高版本Android系统可以下载运行，在低版本Android就一直下载失败？
->请检查插件工程的build.gradle脚本，确保minSdkVersion参数配置与米家app保持一致，目前米家app的minSdkVersion为14
+>请检查插件工程的build.gradle脚本，确保minSdkVersion参数配置与米家app保持一致，目前米家app的minSdkVersion为15
