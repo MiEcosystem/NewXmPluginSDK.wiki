@@ -44,4 +44,4 @@
 >2. 在设备分组列表调起插件，消息为 `IXmPluginMessageReceiver.MSG_BLUETOOTH_PAIRING`
 >插件可通过 `intent.getParcelableArrayListExtra("devices"); ` 获取到该分组下的设备列表
 >
->当设备配对或建立连接成功后需调用 `XmPluginHostApi.instance().notifyBluetoothBinded(mac, token);`将设备的mac和token传递给>智能家庭（token可为空）。
+>3. 当设备配对或建立连接成功后需调用 `XmPluginHostApi.instance().notifyBluetoothBinded(mac, token);`将设备的mac和token传递给>智能家庭（token可为空）。
