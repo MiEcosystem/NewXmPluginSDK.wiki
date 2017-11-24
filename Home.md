@@ -37,3 +37,11 @@
 
 ## 为什么插件在高版本Android系统可以下载运行，在低版本Android就一直下载失败？
 >请检查插件工程的build.gradle脚本，确保minSdkVersion参数配置与米家app保持一致，目前米家app的minSdkVersion为15
+
+## 不符合小米蓝牙标准协议的插件如何获取设备信息
+>1. 在设备列表调起插件，消息为 `IXmPluginMessageReceiver.LAUNCHER`
+>
+>2. 在设备分组列表调起插件，消息为 `IXmPluginMessageReceiver.MSG_BLUETOOTH_PAIRING`
+>插件可通过 `intent.getParcelableArrayListExtra("devices"); ` 获取到该分组下的设备列表
+>
+>当设备配对或建立连接成功后需调用 `XmPluginHostApi.instance().notifyBluetoothBinded(mac, token);`将设备的mac和token传递给>智能家庭（token可为空）。
