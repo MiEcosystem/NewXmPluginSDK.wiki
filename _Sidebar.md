@@ -20,5 +20,5 @@
 * [摄像机相关API](https://github.com/MiEcosystem/ios-rn-sdk/wiki/19-摄像机相关API)
 * [用户体验计划弹窗说明](https://github.com/MiEcosystem/ios-rn-sdk/wiki/21-用户体验计划弹窗说明)
 * [多语言配置说明](https://github.com/MiEcosystem/ios-rn-sdk/wiki/22-多语言配置说明)
-* [小米IOT Spec协议接口API](https://github.com/MiEcosystem/ios-rn-sdk/wiki/23-小米IOT Spec协议接口API)
+* [小米IOT Spec协议接口API](https://github.com/MiEcosystem/ios-rn-sdk/wiki/23-小米IOT-Spec协议接口API)
 * [蓝牙Mesh相关API](https://github.com/MiEcosystem/ios-rn-sdk/wiki/24-蓝牙Mesh相关API)
